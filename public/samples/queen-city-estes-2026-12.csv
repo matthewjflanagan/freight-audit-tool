@@ -1,0 +1,3 @@
+PRO Number,Ship Date,Delivered Date,Origin ZIP,Dest ZIP,Service,Billed Weight,Class,Freight Charge,Discount,Fuel,Liftgate,Residential Delivery,Total
+EXDEC1201,2026-12-04,2026-12-08,28273,29401,LTL Standard,720,85,480,336,38.88,,,182.88
+EXDEC1202,2026-12-10,2026-12-14,28273,23219,LTL Standard,540,150,505,353.5,40.91,70,,262.41
